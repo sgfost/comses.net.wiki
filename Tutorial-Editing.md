@@ -21,7 +21,7 @@ Example:
 ```
 ![Screenshot from 2022-11-14 13-28-52](https://user-images.githubusercontent.com/46429375/201759444-0162d5ee-7552-4c34-b117-f1f03e5928c1.png)
 
-### Info and Warning
+#### Info and Warning
 
 The info and warning callouts can be used anywhere on the page and are meant to display important information in a highlighted block.
 
