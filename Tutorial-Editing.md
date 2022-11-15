@@ -40,7 +40,7 @@ Examples:
 
 ## Video Embedding
 
-Similar to how you can embed an image in markdown with `![alt text](link)`, you are able to use the same syntax to embed videos uploaded to Youtube or Vimeo with the same syntax. The regular video link (`https://www.youtube.com/watch?...` or `https://vimeo.com/...`) should be used instead of the embed link.
+Similar to how you can embed an image in markdown with `![alt text](link)`, you are able to embed videos uploaded to Youtube or Vimeo with the same syntax. The regular video link (`https://www.youtube.com/watch?...` or `https://vimeo.com/...`) should be used instead of the embed link.
 
 Example:
 ```
